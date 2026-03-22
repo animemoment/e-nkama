@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Официальный сайт Нижнекамского муниципального района Республики Татарстан — новости, документы, сервисы">
+    <title>Официальный сайт Нижнекамского муниципального района Республики Татарстан</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+</head>
+<body>
+    <!-- Пропустить к контенту (доступность) -->
+    <a href="#main-content" class="skip-link">Перейти к основному контенту</a>
+
+    <!-- Cookie banner -->
+    <div id="cookieBanner" class="cookie-banner hidden">
+        <div class="container">
+            <p>🍪 Мы используем cookie для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</p>
+            <button class="btn-small" onclick="acceptCookies()">Принять</button>
+        </div>
+    </div>
+
+    <!-- Верхняя панель -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="ru">Рус</button>
+                    <button class="lang-btn" data-lang="tt">Тат</button>
+                </div>
+                <div class="news-ticker" id="newsTicker">
+                    <span class="ticker-label">📢 Важно:</span>
+                    <span class="ticker-text">15 марта в Татарстане ожидается туман • Ярмарки стартуют 15 марта • Приём обращений граждан ежедневно</span>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <span class="social-label">Мы в соцсетях:</span>
+                <div class="social-icons">
+                    <a href="https://vk.com" target="_blank" aria-label="ВКонтакте" title="ВКонтакте">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 13.263h-1.96c-.315 0-.408.248-.968.792-1.358 1.326-1.69 1.51-2.373 1.51-.34 0-.853-.19-1.542-.766v3.024c0 .433-.137.514-.653.514-.95 0-3.278-.59-6.917-5.116C3.48 11.39 3 10.218 3 9.75c0-.248.19-.478.772-.478h1.96c.524 0 .72.23 1.036.774 1.13 2.068 3.024 3.88 3.79 3.88.282 0 .417-.13.417-.756v-2.94c-.086-1.342-.79-1.456-.79-1.926 0-.23.198-.468.772-.468h3.088c.434 0 .59.222.59.756v4.05c0 .434.19.58.315.58.282 0 .516-.146 1.036-.666 1.6-1.792 2.73-4.55 2.73-4.55.138-.315.396-.478.92-.478h1.96c.585 0 .704.3.585.706-.247 1.148-2.62 4.53-2.62 4.53-.206.332-.292.478 0 .478z"/></svg>
+                    </a>
+                    <a href="https://t.me" target="_blank" aria-label="Telegram" title="Telegram">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.902-1.056-.692-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.062 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.477-1.635.099-.002.321.023.465.141a.506.506 0 0 1 .171.317c-.016.066-.021.132-.03.196z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Одноклассники" title="Одноклассники">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm4.33 16.5c-.17.14-.41.21-.68.21H8.35c-.27 0-.51-.07-.68-.21-.17-.14-.27-.34-.27-.56v-1.88c0-.22.1-.42.27-.56.17-.14.41-.21.68-.21h.82V9.5c0-.69.28-1.31.73-1.76.45-.45 1.07-.73 1.76-.73h.68c.69 0 1.31.28 1.76.73.45.45.73 1.07.73 1.76v3.79h.82c.27 0 .51.07.68.21.17.14.27.34.27.56v1.88c0 .22-.1.42-.27.56z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <!-- Мобильное меню -->
+                <button class="mobile-menu-btn" aria-label="Меню" aria-expanded="false" onclick="toggleMobileMenu()">
+                    <span class="hamburger"></span>
+                </button>
+
+                <div class="logo-section">
+                    <a href="index.html" class="logo">
+                        <img src="https://tatcenter.ru/person/belyaev-radmir-ildarovich/" alt="Герб Нижнекамска" class="logo-icon" loading="lazy">
+                        <div class="logo-text">
+                            <span class="logo-title">Официальный сайт</span>
+                            <span class="logo-subtitle">Нижнекамского муниципального района<br>Республики Татарстан</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="header-controls">
+                    <div class="weather-widget" id="weatherWidget">
+                        <span class="weather-icon">🌤️</span>
+                        <span class="weather-temp">+3°C</span>
+                        <span class="weather-desc">Туман</span>
+                    </div>
+                    
+                    <button class="btn-accessibility" onclick="toggleAccessibility()" aria-label="Версия для слабовидящих">
+                        <span class="icon">👁</span>
+                        <span class="text">Для слабовидящих</span>
+                    </button>
+                    
+                    <button class="btn-theme" onclick="toggleDarkMode()" aria-label="Переключить тему">
+                        <span class="icon-moon">🌙</span>
+                        <span class="icon-sun">☀️</span>
+                    </button>
+                    
+                    <form class="search-form" onsubmit="handleSearch(event)" role="search">
+                        <input type="search" placeholder="Поиск..." id="searchInput" aria-label="Поиск по сайту">
+                        <button type="submit" aria-label="Найти">🔍</button>
+                        <div class="search-results" id="searchResults"></div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Главное меню -->
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">🏠 Главная</a></li>
+                    <li class="dropdown">
+                        <a href="#news">📰 Новости</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" data-filter="all">Все новости</a></li>
+                            <li><a href="#" data-filter="society">Общество</a></li>
+                            <li><a href="#" data-filter="safety">Безопасность</a></li>
+                            <li><a href="#" data-filter="youth">Молодежь</a></li>
+                            <li><a href="#" data-filter="economy">Экономика</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#district">🗺️ Район</a></li>
+                    <li><a href="#authorities">🏛️ Власть</a></li>
+                    <li><a href="#documents">📋 Документы</a></li>
+                    <li><a href="#press">📺 Пресс-служба</a></li>
+                    <li><a href="#residents">👥 Жителям</a></li>
+                    <li><a href="#appeals">✉️ Обращения</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Цитата главы с прогресс-баром -->
+    <section class="quote-banner">
+        <div class="container">
+            <div class="quote-content">
+                <div class="quote-photo">
+                    <img src="https://www.business-gazeta.ru/img/2025/09/24/1634567890/radmir-belyaev.jpg" 
+                         alt="Радмир Беляев, Глава района" 
+                         loading="lazy"
+                         onerror="this.src='https://via.placeholder.com/200x250/0066cc/ffffff?text=Радмир+Беляев'">
+                    <span class="quote-badge">Глава района</span>
+                </div>
+                <blockquote>
+                    <p>«С начала этого года мы общими усилиями уже выполняем третью отправку гуманитарного груза нашим бойцам на фронт. Это огромный объем поддержки.»</p>
+                    <cite>
+                        <strong>Радмир Беляев</strong>
+                        <span>Глава Нижнекамского муниципального района</span>
+                    </cite>
+                </blockquote>
+            </div>
+            <div class="quote-actions">
+                <button class="btn-outline" onclick="shareQuote()">🔗 Поделиться</button>
+                <button class="btn-outline" onclick="copyQuote()">📋 Скопировать</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <main class="main-content" id="main-content">
+        <div class="container">
+            <!-- Хлебные крошки -->
+            <nav class="breadcrumbs" aria-label="Навигация">
+                <ol>
+                    <li><a href="index.html">Главная</a></li>
+                    <li aria-current="page">Новости</li>
+                </ol>
+            </nav>
+
+            <div class="content-wrapper">
+                
+                <!-- Левая колонка - Новости -->
+                <section class="news-section" id="news">
+                    <div class="section-header">
+                        <h2>📰 Новости и публикации</h2>
+                        <div class="section-actions">
+                            <a href="#" class="subscribe-link" onclick="openNewsletterModal(event)">📧 Подписка</a>
+                            <button class="btn-filter" onclick="toggleFilters()">🔽 Фильтры</button>
+                        </div>
+                    </div>
+
+                    <!-- Фильтры (скрыты по умолчанию) -->
+                    <div class="filters-panel hidden" id="filtersPanel">
+                        <div class="filter-group">
+                            <label>📅 Период:</label>
+                            <select id="dateFilter" onchange="applyFilters()">
+                                <option value="all">Любое время</option>
+                                <option value="today">Сегодня</option>
+                                <option value="week">За неделю</option>
+                                <option value="month">За месяц</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>📂 Категория:</label>
+                            <select id="categoryFilter" onchange="applyFilters()">
+                                <option value="all">Все категории</option>
+                                <option value="society">Общество</option>
+                                <option value="safety">Безопасность</option>
+                                <option value="youth">Молодежь</option>
+                                <option value="economy">Экономика</option>
+                                <option value="ecology">Экология</option>
+                                <option value="sport">Спорт</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>🔤 Сортировка:</label>
+                            <select id="sortFilter" onchange="applyFilters()">
+                                <option value="newest">Сначала новые</option>
+                                <option value="oldest">Сначала старые</option>
+                                <option value="popular">По популярности</option>
+                            </select>
+                        </div>
+                        <button class="btn-small" onclick="resetFilters()">🔄 Сбросить</button>
+                    </div>
+
+                    <!-- Категории-плитки -->
+                    <div class="categories-grid">
+                        <a href="#" class="category-card" data-category="selo" onclick="filterByCategory(event, 'selo')">
+                            <span class="cat-icon">🌾</span>
+                            <span class="cat-name">Село</span>
+                            <span class="cat-count">12</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="health" onclick="filterByCategory(event, 'health')">
+                            <span class="cat-icon">🏥</span>
+                            <span class="cat-name">Здоровье</span>
+                            <span class="cat-count">8</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="kamfields" onclick="filterByCategory(event, 'kamfields')">
+                            <span class="cat-icon">🏘️</span>
+                            <span class="cat-name">Камские Поляны</span>
+                            <span class="cat-count">15</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="society" onclick="filterByCategory(event, 'society')">
+                            <span class="cat-icon">👥</span>
+                            <span class="cat-name">Общество</span>
+                            <span class="cat-count">34</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="official" onclick="filterByCategory(event, 'official')">
+                            <span class="cat-icon">📋</span>
+                            <span class="cat-name">Официально</span>
+                            <span class="cat-count">21</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="education" onclick="filterByCategory(event, 'education')">
+                            <span class="cat-icon">🎓</span>
+                            <span class="cat-name">Образование</span>
+                            <span class="cat-count">18</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="economy" onclick="filterByCategory(event, 'economy')">
+                            <span class="cat-icon">💼</span>
+                            <span class="cat-name">Экономика</span>
+                            <span class="cat-count">27</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="sport" onclick="filterByCategory(event, 'sport')">
+                            <span class="cat-icon">⚽</span>
+                            <span class="cat-name">Спорт</span>
+                            <span class="cat-count">19</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="safety" onclick="filterByCategory(event, 'safety')">
+                            <span class="cat-icon">🛡️</span>
+                            <span class="cat-name">Безопасность</span>
+                            <span class="cat-count">23</span>
+                        </a>
+                        <a href="#" class="category-card" data-category="ecology" onclick="filterByCategory(event, 'ecology')">
+                            <span class="cat-icon">🌱</span>
+                            <span class="cat-name">Экология</span>
+                            <span class="cat-count">11</span>
+                        </a>
+                    </div>
+
+                    <!-- Список новостей -->
+                    <div class="news-list" id="newsList">
+                        <!-- Новости генерируются через JS -->
+                    </div>
+                    
+                    <div class="load-more-container">
+                        <button class="load-more" id="loadMoreBtn" onclick="loadMoreNews()">
+                            <span class="btn-text">Показать ещё</span>
+                            <span class="btn-loader hidden">⏳ Загрузка...</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Правая колонка - Сайдбар -->
+                <aside class="sidebar">
+                    <!-- Виджет: Афиша -->
+                    <section class="sidebar-block events-widget">
+                        <h3>🎭 Афиша</h3>
+                        <div class="event-card">
+                            <span class="event-date">15 Мар</span>
+                            <div class="event-info">
+                                <h4><a href="#">Весенняя ярмарка</a></h4>
+                                <p>📍 Центр города • 8:00-15:00</p>
+                            </div>
+                        </div>
+                        <div class="event-card">
+                            <span class="event-date">20 Мар</span>
+                            <div class="event-info">
+                                <h4><a href="#">Концерт ко Дню театра</a></h4>
+                                <p>📍 ДК «Нефтехимик» • 18:00</p>
+                            </div>
+                        </div>
+                        <a href="#" class="view-all">Все события →</a>
+                    </section>
+
+                    <!-- Фоторепортажи с лайтбоксом -->
+                    <section class="sidebar-block photo-reports">
+                        <h3>📷 Фоторепортажи</h3>
+                        <ul class="photo-list">
+                            <li>
+                                <a href="#" onclick="openGallery(event, 8)">
+                                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=150&h=100&fit=crop" alt="День города" loading="lazy">
+                                    <div class="photo-info">
+                                        <time>23.09.2024</time>
+                                        <span class="photo-title">День рождения города</span>
+                                        <span class="views">👁 194</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" onclick="openGallery(event, 9)">
+                                    <img src="https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?w=150&h=100&fit=crop" alt="Фестиваль" loading="lazy">
+                                    <div class="photo-info">
+                                        <time>06.07.2024</time>
+                                        <span class="photo-title">Фестиваль дружбы</span>
+                                        <span class="views">👁 70</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" onclick="openGallery(event, 10)">
+                                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=150&h=100&fit=crop" alt="День молодежи" loading="lazy">
+                                    <div class="photo-info">
+                                        <time>30.06.2024</time>
+                                        <span class="photo-title">День молодёжи</span>
+                                        <span class="views">👁 57</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                        <a href="#" class="view-all">Все фото →</a>
+                    </section>
+
+                    <!-- Сервисы -->
+                    <section class="sidebar-block services">
+                        <h3>🔧 Сервисы</h3>
+                        <ul class="services-list">
+                            <li><a href="https://afisha.tatar" target="_blank">📅 Афиша</a></li>
+                            <li><a href="#reception">📝 Приёмная Главы</a></li>
+                            <li><a href="#phones">📞 Справочник</a></li>
+                            <li><a href="https://gosuslugi.ru" target="_blank">🌐 Госуслуги</a></li>
+                            <li><a href="#corruption">🚫 Антикоррупция</a></li>
+                            <li><a href="#map">🗺️ Карта</a></li>
+                            <li><a href="#routes">🚌 Маршруты</a></li>
+                        </ul>
+                    </section>
+
+                    <!-- Быстрый доступ -->
+                    <section class="sidebar-block quick-links">
+                        <h3>⚡ Быстрый доступ</h3>
+                        <div class="quick-grid">
+                            <a href="#spheres">Сферы жизни</a>
+                            <a href="#construction">Стройки</a>
+                            <a href="#help">Помощь</a>
+                            <a href="#donate">Отдам в дар</a>
+                            <a href="#polls">Опросы</a>
+                            <a href="#water">Вода</a>
+                            <a href="#guests">Гостям</a>
+                            <a href="#jobs">Вакансии</a>
+                        </div>
+                    </section>
+
+                    <!-- Опрос -->
+                    <section class="sidebar-block poll-widget">
+                        <h3>🗳️ Опрос</h3>
+                        <p class="poll-question">Как вы оцениваете качество дорог в районе?</p>
+                        <form class="poll-form" onsubmit="submitPoll(event)">
+                            <label><input type="radio" name="poll" value="excellent"> Отлично</label>
+                            <label><input type="radio" name="poll" value="good"> Хорошо</label>
+                            <label><input type="radio" name="poll" value="satisfactory"> Удовлетворительно</label>
+                            <label><input type="radio" name="poll" value="bad"> Плохо</label>
+                            <button type="submit" class="btn-small">Голосовать</button>
+                        </form>
+                        <div class="poll-results hidden">
+                            <div class="poll-bar"><span style="width: 25%">25%</span></div>
+                            <div class="poll-bar"><span style="width: 45%">45%</span></div>
+                            <div class="poll-bar"><span style="width: 20%">20%</span></div>
+                            <div class="poll-bar"><span style="width: 10%">10%</span></div>
+                        </div>
+                    </section>
+
+                    <!-- Форма обращения -->
+                    <section class="sidebar-block feedback">
+                        <h3>❓ Вопрос бизнесу?</h3>
+                        <p>Возникли трудности? Напишите — ответим быстро</p>
+                        <button class="btn-primary" onclick="openFeedbackModal()">✍️ Написать</button>
+                    </section>
+
+                    <!-- Newsletter -->
+                    <section class="sidebar-block newsletter">
+                        <h3>📬 Подписка</h3>
+                        <p>Получайте важные новости на почту</p>
+                        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                            <input type="email" placeholder="Ваш email" required>
+                            <button type="submit">→</button>
+                        </form>
+                    </section>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Наверх">↑</button>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>🏛️ О районе</h4>
+                    <ul>
+                        <li><a href="#history">История</a></li>
+                        <li><a href="#symbols">Символика</a></li>
+                        <li><a href="#honorary">Почётные граждане</a></li>
+                        <li><a href="#awards">Награды</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>📋 Документы</h4>
+                    <ul>
+                        <li><a href="#normative">Нормативная база</a></li>
+                        <li><a href="#privacy">Политика конфиденциальности</a></li>
+                        <li><a href="#terms">Пользовательское соглашение</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>📞 Контакты</h4>
+                    <p>📍 423570, РТ, г. Нижнекамск, пр. Строителей, 12</p>
+                    <p>📞 8 (8555) 42-50-50</p>
+                    <p>✉️ Ispolkomrayona.Nk@tatar.ru</p>
+                    <p>🕐 Пн-Чт: 8:00-17:00, Пт: 8:00-16:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> Нижнекамский муниципальный район. При использовании материалов ссылка на <strong>e-nkama.ru</strong> обязательна.</p>
+                <p class="footer-disclaimer">Сайт носит информационный характер и не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <!-- Галерея -->
+    <div class="modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('galleryModal')" aria-label="Закрыть">×</button>
+            <h3 id="galleryTitle">📷 Фоторепортаж</h3>
+            <div class="gallery-container" id="galleryContainer"></div>
+        </div>
+    </div>
+
+    <!-- Форма обратной связи -->
+    <div class="modal" id="feedbackModal" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('feedbackModal')" aria-label="Закрыть">×</button>
+            <h3>✍️ Написать обращение</h3>
+            <form class="feedback-form" onsubmit="submitFeedback(event)">
+                <input type="text" placeholder="Ваше имя *" required>
+                <input type="email" placeholder="Email *" required>
+                <input type="tel" placeholder="Телефон">
+                <select required>
+                    <option value="">Тема обращения *</option>
+                    <option>ЖКХ</option>
+                    <option>Дороги</option>
+                    <option>Образование</option>
+                    <option>Здравоохранение</option>
+                    <option>Другое</option>
+                </select>
+                <textarea placeholder="Ваш вопрос или предложение *" required rows="4"></textarea>
+                <label class="checkbox-label">
+                    <input type="checkbox" required>
+                    <span>Я согласен на обработку персональных данных</span>
+                </label>
+                <button type="submit" class="btn-primary">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Подписка на новости -->
+    <div class="modal" id="newsletterModal" role="dialog" aria-modal="true">
+        <div class="modal-content modal-small">
+            <button class="modal-close" onclick="closeModal('newsletterModal')" aria-label="Закрыть">×</button>
+            <h3>📧 Подписка на новости</h3>
+            <p>Получайте важные новости Нижнекамска на вашу почту</p>
+            <form class="newsletter-form-large" onsubmit="subscribeNewsletter(event)">
+                <input type="email" placeholder="Ваш email *" required>
+                <label class="checkbox-label">
+                    <input type="checkbox" required>
+                    <span>Согласен получать рассылку</span>
+                </label>
+                <button type="submit" class="btn-primary">Подписаться</button>
+            </form>
+            <p class="modal-note">🔒 Ваши данные защищены. Отписаться можно в любой момент.</p>
+        </div>
+    </div>
+
+    <!-- Уведомления -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
